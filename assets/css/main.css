@@ -2568,11 +2568,12 @@ input, select, textarea {
 
 		.work{
 			display: grid;
-			grid-template-columns: 4fr 5fr;
+			grid-template-columns: 4fr 4fr;
 			gap: 0.8rem;
 			max-width: 1200px;
 			margin: 2rem auto;
 			width: 100%;
+			justify-content: center;
 		}
 
 		.workimage{
@@ -2604,8 +2605,21 @@ input, select, textarea {
 			font-size: 20px;
 		}
 
-		
+		.workbutton{
+			max-width: 30%;
+		}
 
+/*links*/
+
+.links{
+			display: grid;
+			grid-template-columns: 4fr 4fr 4fr;
+			gap: 0.8rem;
+			max-width: 1200px;
+			margin: 2rem auto;
+			width: 100%;
+			justify-content: center;
+		}
 
 /*Scroll fondo*/
 
